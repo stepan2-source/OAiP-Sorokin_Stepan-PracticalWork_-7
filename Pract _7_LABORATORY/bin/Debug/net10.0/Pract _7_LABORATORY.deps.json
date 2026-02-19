@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Pract _7_LABORATORY/1.0.0": {
+        "runtime": {
+          "Pract _7_LABORATORY.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Pract _7_LABORATORY/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
