@@ -19,7 +19,7 @@ class Program
         container.RemoveAt(10);
         container.Insert(10, new Sample(9999, "Моча", DateTime.Now, "Новый", "В ожидании"));
         //Проверяка, что Insert вставил новый Sample
-        //Console.WriteLine(container[10]);
+        Console.WriteLine(container[10]);
 
         try
         {
